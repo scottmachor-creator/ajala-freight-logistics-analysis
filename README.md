@@ -40,7 +40,7 @@ Python (pandas, scikit-learn), PostgreSQL, SQL, Power BI, VS Code, Jupyter
 
 ## Dashboard
 
-<img alt="Overview page" src="https://github.com/user-attachments/assets/1382ff35-c885-4869-ab35-fa627dd76e8c" />
+<img width="1337" height="752" alt="image" src="https://github.com/user-attachments/assets/40c77100-9955-40e3-8491-2de3baae9197" />
 
 <img alt="Dashboard page 2" src="https://github.com/user-attachments/assets/54032190-0802-434e-a179-bd31346bd055" />
 
